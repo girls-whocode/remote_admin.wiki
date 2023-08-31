@@ -1,7 +1,7 @@
-# **Remote Administrator 2.0** - Elevating Server Management to New Horizons
+# **A.R.R.O.W. 2.0** - Elevating Server Management to New Horizons
 
-## Welcome to the Remote Administrator Main Menu
-Experience the epitome of efficient server management with the Remote Administrator (RA) application, version 2.0. Our interface is your gateway to a world of seamless system control, where each selection is an invitation to productivity. The RA application simplifies complexities, guiding you through an array of options presented with precision. Let's explore the main menu, a launchpad to streamline administration.
+## Welcome to the A.R.R.O.W. Main Menu
+Experience the epitome of efficient server management with the A.R.R.O.W. application, version 2.0. Our interface is your gateway to a world of seamless system control, where each selection is an invitation to productivity. The RA application simplifies complexities, guiding you through an array of options presented with precision. Let's explore the main menu, a launchpad to streamline administration.
 
 ## Overview: Navigating Possibilities
 The main menu serves as your portal to the RA application's capabilities. Five distinct options are at your disposal, conveniently navigated using the arrow keys for selection and the enter key for execution. As you delve deeper, you'll discover submenus that keep you oriented and facilitate seamless navigation. Noteworthy is the dynamic nature of our menus; certain options are unveiled only when prerequisites are met, ensuring a guided and efficient experience.
